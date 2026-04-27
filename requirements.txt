@@ -1,7 +1,7 @@
 assemblyai==0.18.0
 openai==0.27.9
 openai_whisper==20230314
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 streamlit==1.25.0
 streamlit_audiorecorder==0.0.2
 websockets==11.0.3
